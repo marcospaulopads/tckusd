@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecionando...</title>
+
+  <!-- ===================== -->
+  <!-- TIKTOK PIXEL -->
+  <!-- ===================== -->
+  <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject = t;
+      var ttq = w[t] = w[t] || [];
+      ttq.methods = ["page","track"];
+      ttq.setAndDefer = function (t, e) {
+        t[e] = function () {
+          t.push([e].concat([].slice.call(arguments)))
+        }
+      };
+      ttq.setAndDefer(ttq, "page");
+      ttq.setAndDefer(ttq, "track");
+      ttq.load('D6155EJC77UECCBSLDA0');
+      ttq.page();
+    }(window, document, 'ttq');
+  </script>
+</head>
+
+<body>
+<script>
+  const params = new URLSearchParams(window.location.search);
+
+  let payload = [];
+  params.forEach((value, key) => {
+    payload.push(`${key}=${value}`);
+  });
+
+  const startPayload = encodeURIComponent(payload.join('|'));
+
+  const BOT_USERNAME = "casadasninfasvip6bot"; // sem @
+  const botLink = `https://t.me/${BOT_USERNAME}?start=${startPayload}`;
+
+  window.location.replace(botLink);
+</script>
+</body>
+</html>
